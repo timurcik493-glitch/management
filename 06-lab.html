@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="ru" class="no-js">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>06 — Практическая лаборатория · MANAGEMENT.</title>
+  <meta name="description" content="Обществознание: практикум по менеджменту. Разбор общественных ситуаций, управленческие решения, аналитические задания и итоговый тест по всем разделам." />
+  <meta name="theme-color" content="#193B39" />
+  <meta name="color-scheme" content="light" />
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <script>
+    (function () {
+      var d = document.documentElement;
+      d.classList.remove('no-js'); d.classList.add('js');
+      window.__mgmtBoot = setTimeout(function () {
+        if (!window.__mgmtBooted) d.classList.add('motion-off');
+      }, 2200);
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Manrope:wght@400..800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/tokens.css" />
+  <link rel="stylesheet" href="./css/base.css" />
+  <link rel="stylesheet" href="./css/page.css" />
+  <link rel="stylesheet" href="./css/lab.css" />
+  <link rel="stylesheet" href="./css/motion.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+
+  <header class="p-header" id="p-header">
+    <div class="container p-header__in">
+      <a class="brand" href="./index.html" aria-label="MANAGEMENT. — на главную">
+        <span class="brand__word">MANAGEMENT<span class="brand__dot">.</span></span>
+      </a>
+      <span class="p-header__crumb mono" aria-hidden="true">Раздел 06 · Практическая лаборатория</span>
+      <div class="p-header__right">
+        <span class="p-header__current mono" id="current-label" aria-live="polite">01 · Как разбирать ситуацию</span>
+        <span class="p-header__pct mono" id="read-pct">0%</span>
+        <button class="toc-btn mono" id="toc-open" type="button" aria-expanded="false" aria-controls="toc">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+          Оглавление
+        </button>
+        <a class="p-header__home mono" href="./index.html">Главная</a>
+      </div>
+    </div>
+    <div class="p-header__progress" aria-hidden="true"><span id="read-progress"></span></div>
+  </header>
+
+  <div class="toc" id="toc" aria-hidden="true">
+    <div class="toc__scrim" id="toc-scrim"></div>
+    <aside class="toc__panel" role="dialog" aria-modal="true" aria-label="Оглавление раздела">
+      <div class="toc__head">
+        <div>
+          <p class="mono toc__kicker">Раздел 06 · Practice Lab</p>
+          <h2 class="toc__title">Содержание</h2>
+        </div>
+        <button class="toc__close" id="toc-close" type="button" aria-label="Закрыть оглавление">
+          <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.6" fill="none" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+        </button>
+      </div>
+      <p class="toc__meta mono"><span id="toc-total">≈ 36 мин</span><span id="toc-left">осталось ≈ 36 мин</span></p>
+      <nav class="toc__list" aria-label="Подразделы">
+        <a class="toc__item" href="#s1" data-toc="s1"><span class="toc__idx mono">01</span><span class="toc__name">Как разбирать ситуацию</span><span class="toc__min mono">4 мин</span><span class="toc__state" aria-hidden="true"></span></a>
+        <a class="toc__item" href="#s2" data-toc="s2"><span class="toc__idx mono">02</span><span class="toc__name">Кейс · Школьный фестиваль</span><span class="toc__min mono">6 мин</span><span class="toc__state" aria-hidden="true"></span></a>
+        <a class="toc__item" href="#s3" data-toc="s3"><span class="toc__idx mono">03</span><span class="toc__name">Кейс · Конфликт в группе</span><span class="toc__min mono">5 мин</span><span class="toc__state" aria-hidden="true"></span></a>
+        <a class="toc__item" href="#s4" data-toc="s4"><span class="toc__idx mono">04</span><span class="toc__name">Кейс · Мастерская</span><span class="toc__min mono">5 мин</span><span class="toc__state" aria-hidden="true"></span></a>
+        <a class="toc__item" href="#s5" data-toc="s5"><span class="toc__idx mono">05</span><span class="toc__name">Аналитические задания</span><span class="toc__min mono">6 мин</span><span class="toc__state" aria-hidden="true"></span></a>
+        <a class="toc__item" href="#s6" data-toc="s6"><span class="toc__idx mono">06</span><span class="toc__name">Итоговый тест</span><span class="toc__min mono">8 мин</span><span class="toc__state" aria-hidden="true"></span></a>
+        <a class="toc__item toc__item--sum" href="#sum" data-toc="sum"><span class="toc__idx mono">✓</span><span class="toc__name">Итоги курса</span><span class="toc__min mono">2 мин</span><span class="toc__state" aria-hidden="true"></span></a>
+      </nav>
+      <div class="toc__foot">
+        <a class="mono" href="./index.html">← На главную</a>
+        <span class="mono">Обществознание · MMXXVI</span>
+      </div>
+    </aside>
+  </div>
+
+  <main id="main" tabindex="-1">
+    <article id="article">
+
+      <section class="ph ph--lab" id="top">
+        <div class="ph__ghost" aria-hidden="true">06</div>
+        <div class="container ph__grid">
+          <div class="ph__copy">
+            <p class="overline mono" data-reveal><span class="overline__tick"></span>Обществознание · Раздел 06</p>
+            <h1 class="ph__title" data-reveal>Практическая <em>лаборатория</em></h1>
+            <p class="ph__en mono" data-reveal>Practice Lab</p>
+            <p class="ph__lead" data-reveal>Теория проверяется решением. Три разобранных случая с последствиями, четыре аналитических задания и итоговый тест по всем шести разделам. Всё считается и оценивается вживую.</p>
+            <div class="ph__meta mono" data-reveal>
+              <span>3 кейса</span><span>4 задания</span><span>10 вопросов теста</span><span>Журнал выполнения</span>
+            </div>
+            <div class="ph__cta" data-reveal>
+              <a class="btn btn--primary" href="#s2">К первому кейсу
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" aria-hidden="true"><path d="M12 4v15M6 13l6 6 6-6"/></svg>
+              </a>
+              <a class="btn btn--ghost" href="#s6">Сразу к тесту</a>
+            </div>
+          </div>
+          <figure class="ph__fig" data-reveal aria-label="Схема: ситуация превращается в решение">
+            <svg viewBox="0 0 420 460" class="draw-svg" id="lab-hero" aria-hidden="true">
+              <g fill="none" stroke="currentColor" stroke-width="1.2">
+                <rect class="draw" x="40" y="60" width="150" height="90"/>
+                <rect class="draw" x="230" y="60" width="150" height="90"/>
+                <rect class="draw" x="40" y="220" width="150" height="90"/>
+                <rect class="draw" x="230" y="220" width="150" height="90"/>
+                <path class="draw" d="M190 105 H230 M115 150 V220 M305 150 V220 M190 265 H230"/>
+                <path class="draw" d="M60 380 H360" stroke-dasharray="4 6"/>
+              </g>
+              <g font-family="'IBM Plex Mono', monospace" font-size="11" letter-spacing="1.5" fill="currentColor">
+                <text x="56" y="96">ФАКТЫ</text><text x="246" y="96">ПРИЧИНЫ</text>
+                <text x="56" y="256">ВАРИАНТЫ</text><text x="246" y="256">РЕШЕНИЕ</text>
+                <text x="60" y="404">ПРОВЕРКА РЕЗУЛЬТАТА</text>
+              </g>
+            </svg>
+            <figcaption class="mono">FIG. 06 — Ситуация · анализ · решение</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Журнал -->
+      <section class="lab-journal" aria-label="Журнал выполнения">
+        <div class="container">
+          <div class="lab-journal__in" data-reveal>
+            <p class="mono lab-journal__title">Журнал лаборатории <span id="lab-count">0 / 6</span></p>
+            <ul class="lab-journal__list" id="lab-list"></ul>
+            <button class="cls-chip" type="button" id="lab-reset">Сбросить журнал</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 01 -->
+      <section class="sec" id="s1" data-min="4" data-title="Как разбирать ситуацию" aria-labelledby="s1-title">
+        <div class="container">
+          <header class="sec__head" data-reveal>
+            <span class="sec__idx mono">01</span>
+            <h2 class="sec__title" id="s1-title">Как разбирать <em>ситуацию</em></h2>
+            <p class="sec__lead">Управленческий разбор — не пересказ происшествия, а последовательность шагов от фактов к проверяемому решению. Пройдите все шесть шагов.</p>
+          </header>
+
+          <div class="method" data-reveal>
+            <div class="method__steps" id="method-steps">
+              <button class="method__step is-active" type="button" data-step="0" aria-pressed="true"><span class="mono">01</span>Факты</button>
+              <button class="method__step" type="button" data-step="1" aria-pressed="false"><span class="mono">02</span>Проблема</button>
+              <button class="method__step" type="button" data-step="2" aria-pressed="false"><span class="mono">03</span>Причины</button>
+              <button class="method__step" type="button" data-step="3" aria-pressed="false"><span class="mono">04</span>Интересы</button>
+              <button class="method__step" type="button" data-step="4" aria-pressed="false"><span class="mono">05</span>Варианты</button>
+              <button class="method__step" type="button" data-step="5" aria-pressed="false"><span class="mono">06</span>Решение</button>
+            </div>
+            <div class="scheme-panel" id="method-panel" aria-live="polite"></div>
+            <p class="mono note-line" id="method-progress">Пройдено шагов: 1 из 6</p>
+          </div>
+
+          <div class="an-note" data-reveal>
+            <p class="mono an-note__label">Главное правило разбора</p>
+            <p>Отделяйте факт от оценки. «Работа не сдана в срок» — факт; «участник безответственный» — оценка. Оценка закрывает анализ, факт открывает его: он позволяет искать причину — не было ресурсов, неясна роль, не согласованы сроки.</p>
+          </div>
+
+          <nav class="pager mono" aria-label="Далее"><a href="#s2">Далее · 02 Кейс «Школьный фестиваль» <span aria-hidden="true">→</span></a></nav>
+        </div>
+      </section>
+
+      <!-- 02 -->
+      <section class="sec sec--warm" id="s2" data-min="6" data-title="Кейс · Школьный фестиваль" aria-labelledby="s2-title">
+        <div class="container">
+          <header class="sec__head" data-reveal>
+            <span class="sec__idx mono">02</span>
+            <h2 class="sec__title" id="s2-title">Кейс · <em>Школьный фестиваль</em></h2>
+            <p class="sec__lead">Вы — координатор оргкомитета. До события три дня, площадка не подтверждена, бюджет ограничен, часть участников перегружена. Примите четыре решения.</p>
+          </header>
+
+          <div class="simcase" data-reveal>
+            <div class="simcase__meters">
+              <div class="meter"><span class="mono meter__label">Безопасность</span><span class="meter__bar"><span id="c1-safety"></span></span><span class="mono meter__val" id="c1-safety-v"></span></div>
+              <div class="meter"><span class="mono meter__label">Довольство участников</span><span class="meter__bar"><span id="c1-sat"></span></span><span class="mono meter__val" id="c1-sat-v"></span></div>
+              <div class="meter"><span class="mono meter__label">Расход бюджета</span><span class="meter__bar"><span id="c1-cost"></span></span><span class="mono meter__val" id="c1-cost-v"></span></div>
+              <div class="meter"><span class="mono meter__label">Доверие к оргкомитету</span><span class="meter__bar"><span id="c1-trust"></span></span><span class="mono meter__val" id="c1-trust-v"></span></div>
+            </div>
+            <div class="simcase__stage">
+              <p class="mono simcase__step" id="c1-step">Решение 1 / 4</p>
+              <h3 class="simcase__q" id="c1-q"></h3>
+              <div class="simcase__opts" id="c1-opts"></div>
+              <div class="simcase__verdict" id="c1-verdict" hidden></div>
+              <button class="btn btn--ghost simcase__reset" id="c1-reset" type="button" hidden>Пройти кейс заново</button>
+            </div>
+            <div class="simcase__log">
+              <p class="mono block-title">Журнал решений</p>
+              <ol class="simcase__loglist" id="c1-log"><li class="mono">Решения ещё не приняты</li></ol>
+            </div>
+          </div>
+
+          <nav class="pager mono" aria-label="Далее"><a href="#s3">Далее · 03 Кейс «Конфликт в группе» <span aria-hidden="true">→</span></a></nav>
+        </div>
+      </section>
+
+      <!-- 03 -->
+      <section class="sec sec--dark" id="s3" data-min="5" data-title="Кейс · Конфликт в группе" aria-labelledby="s3-title">
+        <div class="container">
+          <header class="sec__head" data-reveal>
+            <span class="sec__idx mono">03</span>
+            <h2 class="sec__title" id="s3-title">Кейс · <em>Конфликт в группе</em></h2>
+            <p class="sec__lead">Проектная группа из пяти человек. Двое участников обвиняют друг друга в срыве сроков, остальные молчат. Разберите случай по шагам: диагноз, стратегия, первое действие.</p>
+          </header>
+
+          <div class="quizcase" data-reveal>
+            <div class="quizcase__facts">
+              <p class="mono block-title">Факты</p>
+              <ul class="ticks ticks--dark">
+                <li>Задачи распределены устно, письменно нигде не закреплены.</li>
+                <li>Двое участников считают, что отвечают за один и тот же блок.</li>
+                <li>Часть работы сделана дважды, часть не сделана вовсе.</li>
+                <li>Общий срок сорван на два дня; личных конфликтов раньше не было.</li>
+              </ul>
+            </div>
+            <div class="quizcase__stage">
+              <p class="mono simcase__step" id="c2-step">Шаг 1 / 3</p>
+              <h3 class="simcase__q" id="c2-q"></h3>
+              <div class="simcase__opts" id="c2-opts"></div>
+              <div class="quizcase__fb" id="c2-fb" aria-live="polite"></div>
+              <div class="simcase__verdict" id="c2-verdict" hidden></div>
+              <button class="btn btn--ghost simcase__reset" id="c2-reset" type="button" hidden>Разобрать заново</button>
+            </div>
+          </div>
+
+          <nav class="pager pager--dark mono" aria-label="Далее"><a href="#s4">Далее · 04 Кейс «Мастерская» <span aria-hidden="true">→</span></a></nav>
+        </div>
+      </section>
+
+      <!-- 04 -->
+      <section class="sec" id="s4" data-min="5" data-title="Кейс · Мастерская" aria-labelledby="s4-title">
+        <div class="container">
+          <header class="sec__head" data-reveal>
+            <span class="sec__idx mono">04</span>
+            <h2 class="sec__title" id="s4-title">Кейс · <em>Мастерская</em></h2>
+            <p class="sec__lead">Постоянные издержки — 30 000 ₽ в месяц, цена изделия — 400 ₽, переменные издержки — 250 ₽ на изделие. Посчитайте безубыточность и выберите решение.</p>
+          </header>
+
+          <div class="calc" data-reveal>
+            <div class="calc__task">
+              <p class="mono block-title">Задание 1 · точка безубыточности</p>
+              <p>Сколько изделий нужно продать за месяц, чтобы выручка покрыла все издержки?</p>
+              <div class="calc__answer">
+                <label class="mono calc__label" for="c3-bep">Ваш ответ, шт</label>
+                <input class="calc__input" id="c3-bep" type="number" min="0" max="5000" step="1" inputmode="numeric" placeholder="0" />
+                <button class="cls-chip" type="button" id="c3-check">Проверить</button>
+              </div>
+              <p class="calc__fb mono" id="c3-fb" aria-live="polite"></p>
+            </div>
+            <div class="calc__live">
+              <p class="mono block-title">Калькулятор · проверьте план</p>
+              <label class="sim__slider mono" for="c3-vol">Плановый объём, шт<input type="range" id="c3-vol" min="0" max="500" step="10" value="150" /></label>
+              <div class="econ-meters">
+                <div class="meter"><span class="mono meter__label">Выручка, ₽</span><span class="meter__bar"><span id="c3-rev"></span></span><span class="mono meter__val" id="c3-rev-v"></span></div>
+                <div class="meter"><span class="mono meter__label">Издержки, ₽</span><span class="meter__bar"><span id="c3-tc"></span></span><span class="mono meter__val" id="c3-tc-v"></span></div>
+              </div>
+              <p class="calc__result mono" id="c3-profit"></p>
+            </div>
+          </div>
+
+          <div class="quizcase quizcase--light" data-reveal>
+            <div class="quizcase__stage">
+              <p class="mono block-title">Задание 2 · управленческое решение</p>
+              <h3 class="simcase__q">Спрос稳定的: реально продать около 180 изделий в месяц. Что делать?</h3>
+              <div class="simcase__opts" id="c3-opts"></div>
+              <div class="quizcase__fb" id="c3-dec-fb" aria-live="polite"></div>
+            </div>
+          </div>
+
+          <nav class="pager mono" aria-label="Далее"><a href="#s5">Далее · 05 Аналитические задания <span aria-hidden="true">→</span></a></nav>
+        </div>
+      </section>
+
+      <!-- 05 -->
+      <section class="sec sec--warm" id="s5" data-min="6" data-title="Аналитические задания" aria-labelledby="s5-title">
+        <div class="container">
+          <header class="sec__head" data-reveal>
+            <span class="sec__idx mono">05</span>
+            <h2 class="sec__title" id="s5-title">Аналитические <em>задания</em></h2>
+            <p class="sec__lead">Четыре разных типа заданий: соответствия, порядок шагов, классификация и поиск ошибки. Проверяйте и открывайте разбор.</p>
+          </header>
+
+          <div class="task" data-reveal>
+            <div class="task__head"><p class="mono block-title">Задание A · Соответствия</p><button class="cls-chip" type="button" data-task-check="match">Проверить</button></div>
+            <p class="task__q">Подберите к каждому понятию его определение.</p>
+            <div class="task__rows" id="task-match"></div>
+            <p class="task__fb mono" id="fb-match" aria-live="polite"></p>
+            <div class="acc" data-acc><button class="acc__btn" type="button" aria-expanded="false" aria-controls="an-match"><span>Показать разбор</span><span class="acc__icon" aria-hidden="true"></span></button>
+              <div class="acc__panel" id="an-match"><div class="acc__inner"><p><strong>Эмерджентность</strong> — свойство целого, отсутствующее у частей. <strong>Делегирование</strong> — передача задачи и полномочий при сохранении итоговой ответственности. <strong>Обратная связь</strong> — информация о состоянии объекта, возвращающаяся к субъекту. <strong>Альтернативная стоимость</strong> — ценность отвергнутой альтернативы. <strong>Узкое место</strong> — звено с наименьшей пропускной способностью.</p></div></div>
+            </div>
+          </div>
+
+          <div class="task" data-reveal>
+            <div class="task__head"><p class="mono block-title">Задание B · Порядок шагов</p><button class="cls-chip" type="button" data-task-check="order">Проверить</button></div>
+            <p class="task__q">Расставьте этапы принятия управленческого решения в правильном порядке кнопками ↑ и ↓.</p>
+            <ol class="task__order" id="task-order"></ol>
+            <p class="task__fb mono" id="fb-order" aria-live="polite"></p>
+            <div class="acc" data-acc><button class="acc__btn" type="button" aria-expanded="false" aria-controls="an-order"><span>Показать разбор</span><span class="acc__icon" aria-hidden="true"></span></button>
+              <div class="acc__panel" id="an-order"><div class="acc__inner"><p>Правильный порядок: проблема → диагностика → альтернативы → выбор → реализация → оценка. Пропуск диагностики ведёт к лечению симптома, пропуск альтернатив — к единственному «очевидному» варианту, пропуск оценки — к повторению ошибки.</p></div></div>
+            </div>
+          </div>
+
+          <div class="task" data-reveal>
+            <div class="task__head"><p class="mono block-title">Задание C · Классификация</p><button class="cls-chip" type="button" data-task-check="class">Проверить</button></div>
+            <p class="task__q">Отнесите каждое действие к функции управления.</p>
+            <div class="task__rows" id="task-class"></div>
+            <p class="task__fb mono" id="fb-class" aria-live="polite"></p>
+            <div class="acc" data-acc><button class="acc__btn" type="button" aria-expanded="false" aria-controls="an-class"><span>Показать разбор</span><span class="acc__icon" aria-hidden="true"></span></button>
+              <div class="acc__panel" id="an-class"><div class="acc__inner"><p>Планирование — цели, сроки, критерии. Организация — роли, полномочия, ресурсы. Мотивация — смысл, признание, стимулы. Контроль — сравнение факта с планом и корректировка. Признание вклада — мотивация, а не контроль; распределение ответственных — организация, а не планирование.</p></div></div>
+            </div>
+          </div>
+
+          <div class="task" data-reveal>
+            <div class="task__head"><p class="mono block-title">Задание D · Найдите ошибку</p><button class="cls-chip" type="button" data-task-check="error">Проверить</button></div>
+            <p class="task__q">В разборе ситуации одно утверждение ошибочно. Найдите его.</p>
+            <div class="task__radios" id="task-error"></div>
+            <p class="task__fb mono" id="fb-error" aria-live="polite"></p>
+            <div class="acc" data-acc><button class="acc__btn" type="button" aria-expanded="false" aria-controls="an-error"><span>Показать разбор</span><span class="acc__icon" aria-hidden="true"></span></button>
+              <div class="acc__panel" id="an-error"><div class="acc__inner"><p>Ошибочно утверждение о невозвратных затратах: уже потраченные и невозвратные деньги не должны влиять на выбор будущего шага. Сравниваются только будущие выгоды и будущие затраты. Остальные утверждения корректны.</p></div></div>
+            </div>
+          </div>
+
+          <nav class="pager mono" aria-label="Далее"><a href="#s6">Далее · 06 Итоговый тест <span aria-hidden="true">→</span></a></nav>
+        </div>
+      </section>
+
+      <!-- 06 -->
+      <section class="sec sec--dark" id="s6" data-min="8" data-title="Итоговый тест" aria-labelledby="s6-title">
+        <div class="container">
+          <header class="sec__head" data-reveal>
+            <span class="sec__idx mono">06</span>
+            <h2 class="sec__title" id="s6-title">Итоговый <em>тест</em></h2>
+            <p class="sec__lead">Десять вопросов по всем шести разделам. После каждого ответа — пояснение. В конце — результат по темам и разбор ошибок.</p>
+          </header>
+
+          <div class="test" data-reveal>
+            <div class="test__bar"><span id="test-fill"></span></div>
+            <div class="test__meta mono"><span id="test-count">Вопрос 1 / 10</span><span id="test-score">Верных: 0</span></div>
+            <div class="test__body" id="test-body"></div>
+          </div>
+
+          <nav class="pager pager--dark mono" aria-label="Далее"><a href="#sum">Далее · Итоги курса <span aria-hidden="true">→</span></a></nav>
+        </div>
+      </section>
+
+      <!-- ИТОГИ -->
+      <section class="sec sec--dark sum" id="sum" data-min="2" data-title="Итоги курса" aria-labelledby="sum-title">
+        <div class="container">
+          <header class="sec__head" data-reveal>
+            <span class="sec__idx mono">✓</span>
+            <h2 class="sec__title" id="sum-title">Курс <em>пройден</em></h2>
+          </header>
+          <ol class="sum__list">
+            <li data-reveal><strong>01 Понятие менеджмента.</strong> Управление — целенаправленное воздействие; цикл «планирование → организация → мотивация → контроль» замыкается обратной связью.</li>
+            <li data-reveal><strong>02 Менеджмент в обществе.</strong> Общество — сеть организаций; организация — открытая социальная система, качество управления влияет на качество жизни.</li>
+            <li data-reveal><strong>03 Лидерство и люди.</strong> Влияние и должность — разные вещи; авторитет строится на компетентности и справедливости, мотивация — на потребностях и ожиданиях.</li>
+            <li data-reveal><strong>04 Организация и коллектив.</strong> Структура, роли, коммуникация и ответственность превращают группу в коллектив; конфликт — сигнал о проблеме.</li>
+            <li data-reveal><strong>05 Менеджмент в экономике.</strong> Ресурсы ограничены, узкое место задаёт выпуск, безубыточность считается, критический путь определяет срок.</li>
+            <li data-reveal><strong>06 Практика.</strong> Разбор идёт от фактов к причинам, интересам, вариантам и проверяемому решению — а не от оценки к виновному.</li>
+          </ol>
+
+          <div class="ex-block ex-block--dark" data-reveal>
+            <p class="ex-block__label mono">Что делать дальше</p>
+            <p>Вернитесь к разделу, где тест показал пробел, и разберите его модели ещё раз с другими параметрами. Затем попробуйте применить метод разбора к реальной ситуации: школьный проект, семейные планы, подработка. Управление проверяется результатом совместной деятельности, а не запоминанием определений.</p>
+          </div>
+
+          <div class="course-nav" data-reveal>
+            <a class="course-nav__link" href="./01-foundations.html"><span class="mono">01</span>Понятие менеджмента</a>
+            <a class="course-nav__link" href="./02-society.html"><span class="mono">02</span>Менеджмент в обществе</a>
+            <a class="course-nav__link" href="./03-leadership.html"><span class="mono">03</span>Лидерство и люди</a>
+            <a class="course-nav__link" href="./04-team.html"><span class="mono">04</span>Организация и коллектив</a>
+            <a class="course-nav__link" href="./05-economy.html"><span class="mono">05</span>Менеджмент в экономике</a>
+            <a class="course-nav__link" href="./index.html"><span class="mono">↺</span>На главную</a>
+          </div>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <footer class="p-footer">
+    <div class="container p-footer__in">
+      <div class="p-footer__brand">
+        <span class="brand__word brand__word--light">MANAGEMENT<span class="brand__dot">.</span></span>
+        <span class="mono p-footer__slogan">The art of making things work.</span>
+      </div>
+      <p class="mono p-footer__next">Курс завершён · шесть разделов</p>
+      <div class="p-footer__links mono">
+        <a href="./05-economy.html">← Раздел 05</a>
+        <a href="./index.html">На главную</a>
+        <a href="#top">Наверх ↑</a>
+      </div>
+    </div>
+    <div class="container p-footer__base mono">
+      <span>© MMXXVI — Management. Обществознание · Раздел 06</span>
+      <span>Practice Lab</span>
+    </div>
+  </footer>
+
+  <div class="toast mono" id="toast" role="status" aria-live="polite"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script type="module" src="./js/lab.js"></script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+/* ═══════════ КОМПОЗИЦИИ РАЗДЕЛА 05 ═══════════ */
+.ph--econ .ph__fig { color: var(--petrol); }
+.block-title { color: var(--teal-ink); letter-spacing: .16em; font-size: .6rem; }
+.block-note { color: var(--charcoal-soft); letter-spacing: .12em; font-size: .58rem; }
+.sec--dark .block-title { color: var(--sage-light); }
+.sec--dark .block-note { color: rgba(212,203,185,.7); }
+.note-line { color: var(--charcoal-soft); font-size: .88rem; margin-top: 12px; }
+.sec--dark .note-line { color: var(--limestone); }
+.formula { display: inline-block; padding: 2px 8px; background: rgba(82,118,111,.14); border: 1px solid var(--line); border-radius: 2px; color: var(--teal-ink); }
+
+.econ-block { margin-top: clamp(26px, 4vh, 46px); border: 1px solid var(--line); background: var(--ivory-warm); padding: 24px; border-radius: var(--r-1); display: grid; gap: 18px; }
+.econ-block--dark { border-color: var(--line-light); background: rgba(25,59,57,.4); }
+.econ-block__head { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; align-items: baseline; }
+.econ-meters { display: grid; gap: 12px; }
+.econ-note { color: var(--charcoal-soft); font-size: .95rem; border-top: 1px dashed var(--line-strong); padding-top: 14px; }
+.sec--dark .econ-note { color: var(--limestone); border-top-color: var(--line-light); }
+
+/* Распределение бюджета */
+.alloc { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px 26px; }
+.alloc__presets { display: flex; flex-wrap: wrap; gap: 8px; }
+.alloc .sim__slider { border-left: 2px solid var(--teal); padding-left: 12px; }
+
+/* Поток */
+.bn { display: grid; grid-template-columns: 1fr 28px 1fr 28px 1fr; gap: 10px; align-items: stretch; }
+.bn__station { display: grid; gap: 10px; align-content: start; padding: 18px; border: 1px solid var(--line-light); border-radius: var(--r-1); background: rgba(12,24,23,.35); transition: border-color var(--dur-fast), background var(--dur-fast), box-shadow var(--dur-fast); }
+.bn__station.is-bottleneck { border-color: var(--danger); background: rgba(164,85,63,.14); box-shadow: 0 0 0 1px rgba(164,85,63,.35); }
+.bn__name { color: var(--sage-light); font-size: .58rem; letter-spacing: .14em; }
+.bn__cap { font: 400 1.5rem/1 var(--font-display); color: var(--ivory); }
+.bn__queue { color: var(--warn); font-size: .55rem; letter-spacing: .1em; min-height: 1em; }
+.bn__arrow { display: grid; place-items: center; color: var(--sage-light); font-size: 1.2rem; }
+.bn__flow { height: 8px; border-radius: 999px; overflow: hidden; background: rgba(212,203,185,.12); }
+.bn__flow span { display: block; height: 100%; width: 200%;
+  background: repeating-linear-gradient(90deg, var(--teal) 0 14px, rgba(82,118,111,.25) 14px 28px);
+  animation: flowMove var(--speed, 1.6s) linear infinite; }
+@keyframes flowMove { from { transform: translateX(0); } to { transform: translateX(-28px); } }
+
+/* Графики */
+.chart { margin-top: clamp(26px, 4vh, 46px); border: 1px solid var(--line); background: var(--ivory-warm); padding: 24px; border-radius: var(--r-1); }
+.chart--dark { border-color: var(--line-light); background: rgba(25,59,57,.4); }
+.chart__head { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; align-items: baseline; margin-bottom: 18px; }
+.chart__legend { display: flex; flex-wrap: wrap; gap: 8px 18px; color: var(--charcoal-soft); font-size: .55rem; letter-spacing: .1em; }
+.chart--dark .chart__legend { color: var(--sage-light); }
+.chart__legend span { display: inline-flex; align-items: center; gap: 7px; }
+.lg { width: 14px; height: 3px; border-radius: 2px; display: inline-block; }
+.lg--rev { background: var(--petrol); }
+.lg--cost { background: var(--danger); }
+.lg--fc { background: var(--warn); }
+.lg--profit { background: rgba(95,127,98,.55); height: 10px; }
+.lg--demand { background: var(--limestone); }
+.lg--supply { background: var(--info); }
+.lg--eq { background: var(--ivory); height: 10px; width: 10px; border-radius: 50%; }
+.chart__body { display: grid; grid-template-columns: 260px 1fr; gap: 26px; align-items: start; }
+.chart__controls { display: grid; gap: 16px; }
+.chart__plot { min-width: 0; }
+.chart__svg { width: 100%; height: auto; display: block; }
+.chart__read { display: flex; flex-wrap: wrap; gap: 10px 26px; margin-top: 16px; color: var(--petrol); font-size: .62rem; letter-spacing: .1em; }
+.chart--dark .chart__read { color: var(--ivory); }
+.sd__presets { display: flex; flex-wrap: wrap; gap: 8px; }
+
+/* Ганта */
+.gantt__controls { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px 26px; }
+.gantt { display: grid; gap: 8px; border-top: 1px solid var(--line); padding-top: 14px; }
+.gantt__row { display: grid; grid-template-columns: 190px 1fr 66px; gap: 12px; align-items: center; }
+.gantt__label { font: 600 .84rem/1.3 var(--font-body); color: var(--charcoal); }
+.gantt__track { position: relative; height: 22px; background: rgba(41,45,42,.08); border-radius: 2px; overflow: hidden; }
+.gantt__bar { position: absolute; top: 3px; bottom: 3px; border-radius: 2px; background: var(--teal);
+  display: grid; place-items: center; color: var(--ivory); font: 500 .58rem/1 var(--font-mono);
+  transition: left .4s var(--ease-out-expo), width .4s var(--ease-out-expo), background var(--dur-fast); }
+.gantt__bar.is-critical { background: var(--petrol); box-shadow: inset 0 0 0 1px var(--limestone); }
+.gantt__meta { color: var(--charcoal-soft); font-size: .55rem; letter-spacing: .1em; text-align: right; }
+
+@media (max-width: 1100px) {
+  .chart__body { grid-template-columns: 1fr; }
+  .alloc, .gantt__controls { grid-template-columns: 1fr; }
+}
+@media (max-width: 760px) {
+  .bn { grid-template-columns: 1fr; }
+  .bn__arrow { transform: rotate(90deg); height: 20px; }
+  .gantt__row { grid-template-columns: 1fr; gap: 6px; }
+  .gantt__meta { text-align: left; }
+}
+@media (max-width: 640px) {
+  .econ-block, .chart { padding: 18px; }
+}

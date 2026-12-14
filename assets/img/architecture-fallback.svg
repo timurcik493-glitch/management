@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500">
+  <defs>
+    <radialGradient id="glow" cx="20%" cy="8%" r="75%">
+      <stop offset="0" stop-color="#52766F" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#52766F" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="100" height="100" patternUnits="userSpaceOnUse">
+      <path d="M100 0H0V100" fill="none" stroke="#D4CBB9" stroke-opacity=".05"/>
+    </pattern>
+    <pattern id="win" x="274" y="454" width="108" height="90" patternUnits="userSpaceOnUse">
+      <rect x="11" y="16" width="86" height="58" fill="none" stroke="#929B89" stroke-width="1.2" stroke-opacity=".8"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="1500" fill="#10201F"/>
+  <rect width="1200" height="1500" fill="url(#grid)"/>
+  <rect width="1200" height="1500" fill="url(#glow)"/>
+  <path d="M0 0 L520 0 L120 1500 L0 1500 Z" fill="#D4CBB9" opacity=".04"/>
+
+  <circle cx="830" cy="400" r="290" fill="none" stroke="#52766F" stroke-width="1.5" opacity=".8"/>
+  <path d="M830 110 A290 290 0 0 1 1120 400" fill="none" stroke="#D4CBB9" stroke-width="1" stroke-dasharray="4 6" opacity=".6"/>
+
+  <rect x="234" y="414" width="512" height="16" fill="none" stroke="#D4CBB9" stroke-width="1.5"/>
+  <rect x="250" y="430" width="480" height="770" fill="#193B39" stroke="#D4CBB9" stroke-width="2"/>
+  <rect x="274" y="454" width="432" height="720" fill="url(#win)"/>
+
+  <rect x="730" y="760" width="180" height="440" fill="#193B39" fill-opacity=".6" stroke="#929B89" stroke-width="1.2"/>
+  <path d="M760 780 V1180 M788 780 V1180 M816 780 V1180 M844 780 V1180 M872 780 V1180 M900 780 V1180"
+        stroke="#929B89" stroke-width=".8" opacity=".5"/>
+
+  <path d="M140 1200 H1060" stroke="#D4CBB9" stroke-width="2"/>
+  <path d="M250 1260 H730 M250 1252 V1268 M730 1252 V1268" stroke="#929B89" stroke-width="1.2"/>
+  <text x="466" y="1294" font-family="'IBM Plex Mono', monospace" font-size="22" letter-spacing="3" fill="#929B89">480</text>
+  <path d="M960 430 V1200 M952 430 H968 M952 1200 H968" stroke="#929B89" stroke-width="1.2"/>
+  <text x="978" y="826" font-family="'IBM Plex Mono', monospace" font-size="22" letter-spacing="3" fill="#929B89">770</text>
+
+  <g fill="none" stroke="#D4CBB9" stroke-width="2">
+    <circle cx="880" cy="1136" r="9"/>
+    <path d="M880 1145 V1176 M880 1176 L870 1200 M880 1176 L890 1200 M866 1158 H894"/>
+  </g>
+
+  <path d="M150 150 V190 M130 170 H170" stroke="#929B89" stroke-width="1.5"/>
+  <path d="M60 84 V60 H84 M1116 60 H1140 V84 M60 1416 V1440 H84 M1116 1440 H1140 V1416"
+        fill="none" stroke="#D4CBB9" stroke-width="1.5" opacity=".7"/>
+
+  <text x="140" y="1360" font-family="Georgia, 'Times New Roman', serif" font-size="72" letter-spacing="1" fill="#EAE6DC">MANAGEMENT.</text>
+  <text x="140" y="1402" font-family="'IBM Plex Mono', monospace" font-size="20" letter-spacing="4" fill="#929B89">FIG. 01 — ELEVATION / MINERAL SYSTEM</text>
+  <text x="140" y="1434" font-family="'IBM Plex Mono', monospace" font-size="16" letter-spacing="3" fill="#52766F">SCALE 1:12 · STAGE 01 · MMXXVI</text>
+</svg>

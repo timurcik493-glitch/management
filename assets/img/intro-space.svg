@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <defs>
+    <linearGradient id="hall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#16302E"/>
+      <stop offset="0.55" stop-color="#10201F"/>
+      <stop offset="1" stop-color="#0C1817"/>
+    </linearGradient>
+    <radialGradient id="skylight" cx="50%" cy="6%" r="62%">
+      <stop offset="0" stop-color="#D4CBB9" stop-opacity=".34"/>
+      <stop offset="0.55" stop-color="#52766F" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#52766F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shaft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D4CBB9" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#D4CBB9" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#193B39" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#0C1817"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#hall)"/>
+  <rect width="1600" height="1000" fill="url(#skylight)"/>
+
+  <!-- дальний план: остеклённый фасад -->
+  <g stroke="#52766F" stroke-opacity=".55" fill="none" stroke-width="1.4">
+    <rect x="520" y="180" width="560" height="330"/>
+    <path d="M590 180V510M660 180V510M730 180V510M800 180V510M870 180V510M940 180V510M1010 180V510"/>
+    <path d="M520 250H1080M520 320H1080M520 390H1080M520 460H1080"/>
+  </g>
+  <rect x="520" y="180" width="560" height="330" fill="#D4CBB9" opacity=".05"/>
+
+  <!-- световые шахты -->
+  <path d="M600 0 L760 0 L900 620 L560 620 Z" fill="url(#shaft)"/>
+  <path d="M980 0 L1120 0 L1180 620 L900 620 Z" fill="url(#shaft)" opacity=".7"/>
+
+  <!-- колоннада: перспектива -->
+  <g fill="#0C1817" stroke="#D4CBB9" stroke-opacity=".28" stroke-width="1.6">
+    <rect x="120" y="90" width="86" height="700"/>
+    <rect x="300" y="150" width="62" height="600"/>
+    <rect x="436" y="196" width="44" height="520"/>
+    <rect x="1394" y="90" width="86" height="700"/>
+    <rect x="1238" y="150" width="62" height="600"/>
+    <rect x="1120" y="196" width="44" height="520"/>
+  </g>
+  <g stroke="#D4CBB9" stroke-opacity=".16" stroke-width="1.2" fill="none">
+    <path d="M120 90H1480M300 150H1300M436 196H1164"/>
+    <path d="M0 60 L520 250M1600 60 L1080 250"/>
+  </g>
+
+  <!-- антресоль -->
+  <g stroke="#929B89" stroke-opacity=".4" fill="none" stroke-width="1.4">
+    <path d="M0 430 H436 M1164 430 H1600"/>
+    <path d="M0 446 H436 M1164 446 H1600"/>
+    <path d="M40 430V446M120 430V446M200 430V446M280 430V446M360 430V446M1240 430V446M1320 430V446M1400 430V446M1480 430V446M1560 430V446"/>
+  </g>
+
+  <!-- пол -->
+  <path d="M0 620 H1600 V1000 H0 Z" fill="url(#floor)"/>
+  <g stroke="#D4CBB9" stroke-opacity=".12" stroke-width="1.1" fill="none">
+    <path d="M800 620 L120 1000M800 620 L400 1000M800 620 L640 1000M800 620 L960 1000M800 620 L1200 1000M800 620 L1480 1000"/>
+    <path d="M0 700H1600M0 790H1600M0 900H1600"/>
+  </g>
+  <path d="M520 620 H1080 L1180 1000 H420 Z" fill="#D4CBB9" opacity=".035"/>
+
+  <!-- фигуры на разных планах -->
+  <g fill="none" stroke="#EAE6DC" stroke-linecap="round">
+    <g opacity=".38" stroke-width="2">
+      <g transform="translate(690 596) scale(.62)"><circle cx="0" cy="-40" r="12"/><path d="M0 -28 V10 M-18 -12 H18 M0 10 L-13 44 M0 10 L13 44"/></g>
+      <g transform="translate(742 600) scale(.6)"><circle cx="0" cy="-40" r="12"/><path d="M0 -28 V10 M-18 -12 H18 M0 10 L-13 44 M0 10 L13 44"/></g>
+      <g transform="translate(905 598) scale(.58)"><circle cx="0" cy="-40" r="12"/><path d="M0 -28 V10 M-18 -12 H18 M0 10 L-13 44 M0 10 L13 44"/></g>
+    </g>
+    <g opacity=".62" stroke-width="2.6">
+      <g transform="translate(430 700) scale(.95)"><circle cx="0" cy="-42" r="13"/><path d="M0 -29 V12 M-20 -12 H20 M0 12 L-15 48 M0 12 L15 48"/></g>
+      <g transform="translate(1140 712) scale(1)"><circle cx="0" cy="-42" r="13"/><path d="M0 -29 V12 M-20 -12 H20 M0 12 L-15 48 M0 12 L15 48"/></g>
+      <g transform="translate(1196 716) scale(.96)"><circle cx="0" cy="-42" r="13"/><path d="M0 -29 V12 M-20 -12 H20 M0 12 L-15 48 M0 12 L15 48"/></g>
+    </g>
+    <g opacity=".9" stroke-width="3.4">
+      <g transform="translate(660 880) scale(1.5)"><circle cx="0" cy="-44" r="14"/><path d="M0 -30 V14 M-22 -13 H22 M0 14 L-16 52 M0 14 L16 52"/></g>
+      <g transform="translate(760 892) scale(1.55)"><circle cx="0" cy="-44" r="14"/><path d="M0 -30 V14 M-22 -13 H22 M0 14 L-16 52 M0 14 L16 52"/></g>
+    </g>
+  </g>
+
+  <!-- тени на полу -->
+  <g fill="#0C1817" opacity=".45">
+    <ellipse cx="660" cy="962" rx="70" ry="12"/>
+    <ellipse cx="762" cy="976" rx="74" ry="13"/>
+    <ellipse cx="430" cy="756" rx="42" ry="8"/>
+    <ellipse cx="1168" cy="770" rx="52" ry="9"/>
+  </g>
+
+  <rect width="1600" height="1000" fill="#193B39" opacity=".18"/>
+  <g stroke="#D4CBB9" stroke-opacity=".2" stroke-width="1.4" fill="none">
+    <path d="M48 92V48H92M1508 48h44v44M48 908v44h44M1508 952h44v-44"/>
+  </g>
+  <text x="60" y="962" font-family="'IBM Plex Mono', monospace" font-size="15" letter-spacing="4" fill="#929B89" opacity=".7">MGMT · THE HUMAN SYSTEM · STILL FRAME</text>
+</svg>

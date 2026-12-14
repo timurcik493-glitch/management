@@ -1,0 +1,73 @@
+/* ═══════════════════════════════════════════════
+   MANAGEMENT. — DESIGN TOKENS · MINERAL ARCHITECTURE
+   ═══════════════════════════════════════════════ */
+:root {
+  /* Базовая минеральная палитра */
+  --petrol:        #193B39;
+  --teal:          #52766F;
+  --sage:          #929B89;
+  --limestone:     #D4CBB9;
+  --ivory:         #EAE6DC;
+  --charcoal:      #292D2A;
+
+  /* Производные ступени (в рамках семьи) */
+  --petrol-deep:   #10201F;   /* тёмная плоскость секций */
+  --petrol-ink:    #0C1817;   /* футер, скрим */
+  --teal-ink:      #3F5D57;   /* мелкий цветной текст на светлом (AA) */
+  --sage-light:    #A9B2A0;   /* мелкий текст на тёмном (AA) */
+  --limestone-soft:#DFD8C9;
+  --ivory-warm:    #F2EFE7;
+  --charcoal-soft: #4A504B;   /* вторичный текст на светлом */
+
+  /* Семантика — приглушённая, минеральная */
+  --ok:     #5F7F62;
+  --warn:   #B08A4F;
+  --danger: #A4553F;
+  --info:   #4E7A8A;
+
+  /* Линии и сетка */
+  --line:        rgba(41, 45, 42, .14);
+  --line-strong: rgba(41, 45, 42, .28);
+  --line-light:  rgba(212, 203, 185, .16);
+  --grid-dark:   rgba(41, 45, 42, .055);
+  --grid-light:  rgba(212, 203, 185, .05);
+
+  /* Типографика */
+  --font-display: "Instrument Serif", Georgia, "Times New Roman", serif;
+  --font-body:    "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono:    "IBM Plex Mono", ui-monospace, "SF Mono", Consolas, monospace;
+
+  --fs-hero:  clamp(2.1rem, 10.5vw, 11.5rem);
+  --fs-h2:    clamp(2rem, 4.6vw, 3.6rem);
+  --fs-h3:    clamp(1.6rem, 3vw, 2.4rem);
+  --fs-lead:  clamp(1.25rem, 2.2vw, 1.7rem);
+  --fs-body:  1.0625rem;
+  --fs-small: .875rem;
+  --fs-mono:  .6875rem;
+
+  /* Ритм */
+  --nav-h: 72px;
+  --container: 1600px;
+  --gutter: clamp(20px, 4vw, 64px);
+  --r-1: 2px;
+
+  /* Motion-язык (документирован в разделе «Система») */
+  --ease-out-expo: cubic-bezier(.16, 1, .3, 1);
+  --ease-inout:    cubic-bezier(.83, 0, .17, 1);
+  --ease-soft:     cubic-bezier(.25, .46, .45, .94);
+  --dur-fast: .22s;
+  --dur-med:  .45s;
+  --dur-slow: .9s;
+
+  /* Слои */
+  --z-header: 40;
+  --z-menu:   70;
+  --z-intro:  80;
+  --z-grain:  90;
+  --z-toast:  95;
+  --z-skip:   100;
+}
+
+@media (max-width: 640px) {
+  :root { --nav-h: 60px; }
+}

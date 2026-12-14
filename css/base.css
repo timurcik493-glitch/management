@@ -1,0 +1,104 @@
+/* ═══════════ RESET + БАЗА ═══════════ */
+*, *::before, *::after { box-sizing: border-box; }
+* { margin: 0; }
+
+html {
+  scroll-behavior: smooth;
+  scrollbar-color: var(--teal) var(--limestone-soft);
+  scrollbar-width: thin;
+  overflow-x: hidden;
+  overflow-x: clip;
+}
+html.is-locked { overflow: hidden; }
+
+body {
+  font: 400 var(--fs-body)/1.65 var(--font-body);
+  color: var(--charcoal);
+  background: var(--ivory);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+  overflow-x: clip;
+  overscroll-behavior-y: none;
+}
+
+img, svg { display: block; max-width: 100%; }
+button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+a { color: inherit; text-decoration: none; }
+ul[aria-label], ul[class] { list-style: none; padding: 0; }
+em { font-style: italic; }
+[id] { scroll-margin-top: calc(var(--nav-h) + 20px); }
+#main:focus { outline: none; }
+
+::selection { background: var(--petrol); color: var(--ivory); }
+
+:focus-visible { outline: 2px solid var(--teal-ink); outline-offset: 3px; }
+.intro :focus-visible, .menu :focus-visible, .foundation :focus-visible,
+.site-footer :focus-visible { outline-color: var(--limestone); }
+
+/* Скроллбар в языке проекта */
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-track { background: var(--ivory); }
+::-webkit-scrollbar-thumb { background: var(--teal); border: 2px solid var(--ivory); }
+::-webkit-scrollbar-thumb:hover { background: var(--petrol); }
+
+/* Утилиты */
+.container { width: min(var(--container), 100% - var(--gutter) * 2); margin-inline: auto; }
+.mono {
+  font-family: var(--font-mono);
+  font-size: var(--fs-mono);
+  font-weight: 500;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+.overline {
+  display: inline-flex; align-items: center; gap: 12px;
+  color: var(--teal-ink); letter-spacing: .22em;
+}
+.overline--light { color: var(--sage-light); }
+.overline__tick { width: 8px; height: 8px; background: currentColor; flex: none; }
+
+.mask { display: block; overflow: hidden; padding: .09em 0 .07em; margin: -.09em 0 -.07em; }
+.mask__in { display: block; }
+
+.skip-link {
+  position: fixed; top: 12px; left: 12px; z-index: var(--z-skip);
+  padding: 12px 18px; background: var(--petrol); color: var(--ivory);
+  font: 600 .85rem/1 var(--font-body);
+  transform: translateY(-300%); transition: transform var(--dur-med) var(--ease-out-expo);
+}
+.skip-link:focus-visible { transform: none; }
+
+/* Зерно материала — поверх всего, статично (без мерцания) */
+.grain {
+  position: fixed; inset: 0; z-index: var(--z-grain);
+  pointer-events: none; opacity: .06; mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)' opacity='0.55'/%3E%3C/svg%3E");
+  background-size: 240px 240px;
+}
+
+/* Начальные состояния входа: только когда JS活的 и motion разрешён.
+   Нет JS / сбой модулей / нет GSAP → всё видно (страховка .motion-off). */
+.js:not(.motion-off) [data-hero],
+.js:not(.motion-off) [data-reveal] { opacity: 0; }
+.js:not(.motion-off) [data-hero-title] { transform: translateY(115%); }
+.js:not(.motion-off) .hero__rule-line { transform: scaleX(0); }
+.js:not(.motion-off) .hero__frame { clip-path: inset(0% 0% 100% 0%); }
+.js:not(.motion-off) .hero__media :is(.hero__caption, .media-chip, .corner) { opacity: 0; }
+.intro-pending .site-header { opacity: 0; }
+
+.motion-off .intro { display: none !important; }
+.motion-off.intro-replay .intro { display: block !important; }
+.motion-off [data-hero], .motion-off [data-reveal],
+.motion-off .hero__media :is(.hero__caption, .media-chip, .corner) {
+  opacity: 1 !important; visibility: visible !important; transform: none !important;
+}
+.motion-off [data-hero-title] { transform: none !important; }
+.motion-off .hero__rule-line { transform: scaleX(1) !important; }
+.motion-off .hero__frame { clip-path: none !important; }
+.motion-off .hero__img { transform: none !important; }
+.motion-off #site-header { opacity: 1 !important; transform: none !important; }

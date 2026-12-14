@@ -1,0 +1,534 @@
+<!doctype html>
+<html lang="ru" class="no-js">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MANAGEMENT. — The Art of Making Things Work</title>
+  <meta name="description" content="MANAGEMENT. — образовательный проект по обществознанию. Управление обществом начинается с понимания людей: менеджмент, организации, лидерство, коллектив, экономика и практика." />
+  <meta name="theme-color" content="#193B39" />
+  <meta name="color-scheme" content="light" />
+  <meta property="og:title" content="MANAGEMENT. — The Art of Making Things Work" />
+  <meta property="og:description" content="Образовательный проект по обществознанию о менеджменте: как управление объединяет людей в организации и почему от него зависит жизнь общества." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <script>
+    (function () {
+      var d = document.documentElement;
+      d.classList.remove('no-js'); d.classList.add('js');
+      var http = /^https?:$/.test(location.protocol);
+      var reduced = false, seen = false;
+      try { reduced = matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) {}
+      try { seen = sessionStorage.getItem('mgmt:intro:v1') === '1'; } catch (e) {}
+      var force = location.hash === '#intro';
+      if (http && !reduced && (!seen || force)) d.classList.add('intro-pending');
+      window.__mgmtBoot = setTimeout(function () {
+        if (!window.__mgmtBooted) d.classList.add('motion-off');
+      }, 2200);
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://images.unsplash.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Manrope:wght@400..800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/tokens.css" />
+  <link rel="stylesheet" href="./css/base.css" />
+  <link rel="stylesheet" href="./css/components.css" />
+  <link rel="stylesheet" href="./css/home.css" />
+  <link rel="stylesheet" href="./css/intro.css" />
+  <link rel="stylesheet" href="./css/motion.css" />
+    <link rel="stylesheet" href="./css/photos.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+
+  <!-- ═══════════ CINEMATIC INTRO · THE HUMAN SYSTEM ═══════════ -->
+  <div id="intro" class="intro" role="dialog" aria-modal="true" aria-label="Вступительная заставка: The Human System" hidden>
+    <div class="ci__stage">
+
+      <div class="ci__space" aria-hidden="true">
+        <div class="ci__shot" data-shot="0">
+          <div class="ci__shot-inner">
+            <img class="ci__img" src="./assets/img/intro-space.svg" width="1600" height="1000" alt="" decoding="async" />
+            <img class="ci__img ci__img--photo" alt="" decoding="async"
+                 data-src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?q=70&auto=format&fit=crop"
+                 data-alt="https://images.unsplash.com/photo-1449157291145-7efd050a4d0e?q=70&auto=format&fit=crop" />
+          </div>
+        </div>
+        <div class="ci__shot" data-shot="1">
+          <div class="ci__shot-inner">
+            <img class="ci__img" src="./assets/img/people-fallback.svg" width="1200" height="1500" alt="" decoding="async" />
+            <img class="ci__img ci__img--photo" alt="" decoding="async"
+                 data-src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?q=70&auto=format&fit=crop"
+                 data-alt="https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=70&auto=format&fit=crop" />
+          </div>
+        </div>
+        <div class="ci__shot" data-shot="2">
+          <div class="ci__shot-inner">
+            <img class="ci__img" src="./assets/img/intro-space.svg" width="1600" height="1000" alt="" decoding="async" />
+            <img class="ci__img ci__img--photo" alt="" decoding="async"
+                 data-src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?q=70&auto=format&fit=crop"
+                 data-alt="https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=70&auto=format&fit=crop" />
+          </div>
+        </div>
+      </div>
+
+      <div class="ci__grade" aria-hidden="true"></div>
+      <div class="ci__beam" aria-hidden="true"></div>
+      <div class="ci__vignette" aria-hidden="true"></div>
+
+      <svg class="ci__net" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+        <path class="ci__frame" d="M170 88 H1030 V612 H170 Z" fill="none" stroke="currentColor" stroke-width="1.2"/>
+        <g class="ci__links" fill="none" stroke="currentColor" stroke-width="1.3">
+          <line class="ci__link" data-a="0" data-b="1" x1="600" y1="150" x2="330" y2="330"/>
+          <line class="ci__link" data-a="0" data-b="2" x1="600" y1="150" x2="600" y2="360"/>
+          <line class="ci__link" data-a="0" data-b="3" x1="600" y1="150" x2="870" y2="330"/>
+          <line class="ci__link" data-a="1" data-b="4" x1="330" y1="330" x2="250" y2="540"/>
+          <line class="ci__link" data-a="2" data-b="5" x1="600" y1="360" x2="520" y2="560"/>
+          <line class="ci__link" data-a="3" data-b="6" x1="870" y1="330" x2="790" y2="545"/>
+          <line class="ci__link ci__link--peer" data-a="4" data-b="5" x1="250" y1="540" x2="520" y2="560" stroke-dasharray="5 8"/>
+          <line class="ci__link ci__link--peer" data-a="5" data-b="6" x1="520" y1="560" x2="790" y2="545" stroke-dasharray="5 8"/>
+        </g>
+        <g class="ci__nodes" fill="none" stroke="currentColor">
+          <g class="ci__node" transform="translate(600 150)"><circle class="ci__halo" r="30" stroke-dasharray="3 7" stroke-width="1"/><circle class="ci__dot" r="7" stroke-width="1.6"/><circle class="ci__core" r="2.6" fill="currentColor" stroke="none"/></g>
+          <g class="ci__node" transform="translate(330 330)"><circle class="ci__dot" r="6" stroke-width="1.6"/><circle class="ci__core" r="2.2" fill="currentColor" stroke="none"/></g>
+          <g class="ci__node" transform="translate(600 360)"><circle class="ci__dot" r="6" stroke-width="1.6"/><circle class="ci__core" r="2.2" fill="currentColor" stroke="none"/></g>
+          <g class="ci__node" transform="translate(870 330)"><circle class="ci__dot" r="6" stroke-width="1.6"/><circle class="ci__core" r="2.2" fill="currentColor" stroke="none"/></g>
+          <g class="ci__node" transform="translate(250 540)"><circle class="ci__dot" r="6" stroke-width="1.6"/><circle class="ci__core" r="2.2" fill="currentColor" stroke="none"/></g>
+          <g class="ci__node" transform="translate(520 560)"><circle class="ci__dot" r="6" stroke-width="1.6"/><circle class="ci__core" r="2.2" fill="currentColor" stroke="none"/></g>
+          <g class="ci__node" transform="translate(790 545)"><circle class="ci__dot" r="6" stroke-width="1.6"/><circle class="ci__core" r="2.2" fill="currentColor" stroke="none"/></g>
+        </g>
+        <g class="ci__marks" fill="none" stroke="currentColor" stroke-width="1.2">
+          <path d="M170 636 H1030 M170 628 V644 M1030 628 V644"/>
+        </g>
+        <g class="ci__labels" fill="currentColor" font-family="'IBM Plex Mono', monospace" font-size="13" letter-spacing="2.4">
+          <text x="646" y="132">КООРДИНАЦИЯ</text>
+          <text x="860" y="596">УЧАСТНИКИ</text>
+          <text x="600" y="672" text-anchor="middle">ОБЩАЯ ЦЕЛЬ</text>
+        </g>
+      </svg>
+            <!-- Сфера общества: тонкая каркасная структура, собирается к финалу -->
+      <div class="ci__sphere-wrap" aria-hidden="true">
+        <svg class="ci__sphere" viewBox="0 0 600 600" focusable="false">
+          <g class="ci__sphere-inner">
+            <path class="s-outer" d="M80 300 A220 220 0 1 1 520 300 A220 220 0 1 1 80 300" fill="none" stroke="currentColor" stroke-width="1.4"/>
+            <path class="s-tick" d="M520 300 H534 M66 300 H80 M300 80 V66 M300 520 V534 M455.6 144.4 L465.5 134.5 M144.4 144.4 L134.5 134.5 M455.6 455.6 L465.5 465.5 M144.4 455.6 L134.5 465.5" fill="none" stroke="currentColor" stroke-width="1.4"/>
+            <g class="s-meridians" fill="none" stroke="currentColor" stroke-width="1.1">
+              <path class="s-mer" d="M130 300 A170 220 0 1 1 470 300 A170 220 0 1 1 130 300"/>
+              <path class="s-mer" d="M188 300 A112 220 0 1 1 412 300 A112 220 0 1 1 188 300"/>
+              <path class="s-mer" d="M246 300 A54 220 0 1 1 354 300 A54 220 0 1 1 246 300"/>
+              <path class="s-mer" d="M300 80 V520"/>
+            </g>
+            <g class="s-parallels" fill="none" stroke="currentColor" stroke-width="1.1">
+              <path class="s-par" d="M80 300 A220 58 0 1 1 520 300 A220 58 0 1 1 80 300"/>
+              <path class="s-par" d="M125 205 A175 38 0 1 1 475 205 A175 38 0 1 1 125 205"/>
+              <path class="s-par" d="M125 395 A175 38 0 1 1 475 395 A175 38 0 1 1 125 395"/>
+              <path class="s-par" d="M200 140 A100 20 0 1 1 400 140 A100 20 0 1 1 200 140"/>
+              <path class="s-par" d="M200 460 A100 20 0 1 1 400 460 A100 20 0 1 1 200 460"/>
+            </g>
+            <g class="s-orbit-g s-orbit-a" transform="rotate(-24 300 300)" fill="none" stroke="currentColor" stroke-width="1.3">
+              <path class="s-orbit" d="M48 300 A252 66 0 1 1 552 300 A252 66 0 1 1 48 300"/>
+            </g>
+            <g class="s-orbit-g s-orbit-b" transform="rotate(36 300 300)" fill="none" stroke="currentColor" stroke-width="1.3">
+              <path class="s-orbit" d="M38 300 A262 54 0 1 1 562 300 A262 54 0 1 1 38 300"/>
+            </g>
+            <g class="s-orbit-g s-orbit-c" transform="rotate(66 300 300)" fill="none" stroke="currentColor" stroke-width="1.3">
+              <path class="s-orbit" d="M60 300 A240 92 0 1 1 540 300 A240 92 0 1 1 60 300"/>
+            </g>
+            <g class="s-nodes">
+              <circle class="s-ring" cx="300" cy="80" r="6" fill="none" stroke="currentColor" stroke-width="1.2"/>
+              <circle class="s-ring" cx="300" cy="520" r="6" fill="none" stroke="currentColor" stroke-width="1.2"/>
+              <circle class="s-node" cx="80" cy="300" r="2.6" fill="currentColor"/>
+              <circle class="s-node" cx="520" cy="300" r="2.6" fill="currentColor"/>
+              <circle class="s-node" cx="188" cy="168" r="2.6" fill="currentColor"/>
+              <circle class="s-node" cx="412" cy="168" r="2.6" fill="currentColor"/>
+              <circle class="s-node" cx="150" cy="398" r="2.6" fill="currentColor"/>
+              <circle class="s-node" cx="450" cy="398" r="2.6" fill="currentColor"/>
+              <circle class="s-node" cx="238" cy="118" r="2.4" fill="currentColor"/>
+              <circle class="s-node" cx="362" cy="482" r="2.4" fill="currentColor"/>
+              <circle class="s-node" cx="122" cy="236" r="2.4" fill="currentColor"/>
+              <circle class="s-node" cx="478" cy="364" r="2.4" fill="currentColor"/>
+            </g>
+          </g>
+        </svg>
+      </div>
+
+      <div class="ci__center">
+        <div class="ci__wordmark">
+          <span class="sr-only">MANAGEMENT.</span>
+          <span class="ci__letters" aria-hidden="true"><span class="ci__letter"><span class="ci__letter-in">M</span></span><span class="ci__letter"><span class="ci__letter-in">A</span></span><span class="ci__letter"><span class="ci__letter-in">N</span></span><span class="ci__letter"><span class="ci__letter-in">A</span></span><span class="ci__letter"><span class="ci__letter-in">G</span></span><span class="ci__letter"><span class="ci__letter-in">E</span></span><span class="ci__letter"><span class="ci__letter-in">M</span></span><span class="ci__letter"><span class="ci__letter-in">E</span></span><span class="ci__letter"><span class="ci__letter-in">N</span></span><span class="ci__letter"><span class="ci__letter-in">T</span></span><span class="ci__letter"><span class="ci__letter-in ci__letter-in--dot">.</span></span></span>
+        </div>
+        <div class="ci__rule" aria-hidden="true"></div>
+        <p class="ci__slogan">THE ART OF MAKING THINGS WORK.</p>
+        <p class="ci__caption mono">AN EDUCATIONAL PROJECT IN SOCIAL STUDIES.</p>
+      </div>
+
+      <div class="ci__bar ci__bar--top">
+        <span class="mono">MGMT — SOCIAL STUDIES</span>
+        <span class="mono ci__slate">THE HUMAN SYSTEM</span>
+      </div>
+      <div class="ci__bar ci__bar--bottom">
+        <span class="ci__chapter mono" aria-live="polite"><i class="ci__tick" aria-hidden="true"></i><span class="ci__chapter-text">01 — Пространство</span></span>
+        <button class="ci__skip mono" type="button" aria-keyshortcuts="Escape" aria-label="Пропустить заставку">
+          Skip intro <span aria-hidden="true">→</span>
+        </button>
+      </div>
+
+      <div class="ci__progress" aria-hidden="true"><span></span></div>
+    </div>
+  </div>
+
+  <!-- ═══════════ ШАПКА ═══════════ -->
+  <header class="site-header" id="site-header">
+    <div class="container site-header__in">
+      <a class="brand" href="#top" aria-label="MANAGEMENT. — в начало">
+        <span class="brand__word">MANAGEMENT<span class="brand__dot">.</span></span>
+        <span class="brand__tag mono" aria-hidden="true">ОБЩЕСТВОЗНАНИЕ</span>
+      </a>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a class="site-nav__link mono" href="#about" data-navlink="about">О проекте</a>
+        <a class="site-nav__link mono" href="#map" data-navlink="map">Программа</a>
+        <a class="site-nav__link mono" href="#system" data-navlink="system">Система знаний</a>
+      </nav>
+      <div class="site-header__act">
+        <button class="replay-btn mono" type="button" data-replay aria-label="Повторить вступительную заставку">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 3v4h-4"/></svg>
+          <span class="replay-btn__label">Заставка</span>
+        </button>
+        <a class="btn btn--primary btn--sm" href="./01-foundations.html">Начать</a>
+        <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Открыть меню"><span></span><span></span></button>
+      </div>
+    </div>
+    <div class="site-header__progress" aria-hidden="true"><span id="nav-progress"></span></div>
+  </header>
+
+  <div class="menu" id="menu" aria-hidden="true">
+    <div class="menu__head container">
+      <span class="brand__word brand__word--light">MANAGEMENT<span class="brand__dot">.</span></span>
+      <button class="menu__close" type="button" aria-label="Закрыть меню"><svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="1.6" fill="none" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+    </div>
+        <nav class="menu__nav container" aria-label="Меню">
+      <a class="menu__link" href="#top"><span class="menu__idx mono">00</span><span class="menu__word">Начало</span></a>
+      <a class="menu__link" href="#about"><span class="menu__idx mono">·</span><span class="menu__word">О проекте</span></a>
+      <a class="menu__link" href="#map"><span class="menu__idx mono">·</span><span class="menu__word">Программа</span></a>
+      <a class="menu__link" href="#system"><span class="menu__idx mono">·</span><span class="menu__word">Система знаний</span></a>
+      <a class="menu__link" href="./01-foundations.html"><span class="menu__idx mono">01</span><span class="menu__word">Понятие менеджмента</span></a>
+      <a class="menu__link" href="./02-society.html"><span class="menu__idx mono">02</span><span class="menu__word">Менеджмент в обществе</span></a>
+      <a class="menu__link" href="./03-leadership.html"><span class="menu__idx mono">03</span><span class="menu__word">Лидерство и люди</span></a>
+      <a class="menu__link" href="./04-team.html"><span class="menu__idx mono">04</span><span class="menu__word">Организация и коллектив</span></a>
+      <a class="menu__link" href="./05-economy.html"><span class="menu__idx mono">05</span><span class="menu__word">Менеджмент в экономике</span></a>
+      <a class="menu__link" href="./06-lab.html"><span class="menu__idx mono">06</span><span class="menu__word">Практическая лаборатория</span></a>
+      <button class="menu__link menu__link--btn" type="button" data-replay><span class="menu__idx mono">↻</span><span class="menu__word">Заставка</span></button>
+    </nav>
+    <div class="menu__foot container mono"><span>THE ART OF MAKING THINGS WORK.</span><span>ОБЩЕСТВОЗНАНИЕ · MMXXVI</span></div>
+  </div>
+
+  <main id="main" tabindex="-1">
+
+    <!-- ═══════════ HERO ═══════════ -->
+    <section class="hm-hero" id="top" aria-label="MANAGEMENT. — первый экран">
+      <div class="container hm-hero__in">
+        <p class="hm-hero__over overline mono" data-hero><span class="overline__tick" aria-hidden="true"></span>Обществознание · образовательный проект</p>
+
+        <h1 class="hm-hero__word"><span class="mask"><span class="mask__in" data-hero-title>MANAGEMENT<span class="hm-dot">.</span></span></span></h1>
+
+        <div class="hm-hero__rule" data-hero>
+          <span class="hm-hero__rule-line" aria-hidden="true"></span>
+          <span class="hm-hero__slogan">THE ART OF MAKING THINGS WORK.</span>
+        </div>
+
+        <div class="hm-hero__grid">
+          <div class="hm-hero__copy">
+            <h2 class="hm-hero__head"><span class="mask"><span class="mask__in" data-hero-head>Управление обществом начинается с понимания <em>людей</em></span></span></h2>
+            <p class="hm-hero__lead" data-hero>Менеджмент — это не про кресло руководителя. Это про то, как разные люди с разными интересами договариваются об общей цели, распределяют работу и доводят её до результата. Проект разбирает эту механику последовательно: от понятия управления до экономики и практических ситуаций.</p>
+            <div class="hm-hero__act" data-hero>
+              <a class="btn btn--primary" href="#map">Исследовать проект
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+              </a>
+              <a class="btn btn--ghost" href="./01-foundations.html">Открыть раздел 01</a>
+            </div>
+            <dl class="hm-hero__meta" data-hero>
+              <div><dt class="mono">Предмет</dt><dd>Обществознание</dd></div>
+              <div><dt class="mono">Программа</dt><dd>6 разделов</dd></div>
+              <div><dt class="mono">Сейчас доступен</dt><dd>Раздел 01</dd></div>
+            </dl>
+          </div>
+
+          <figure class="hm-hero__media">
+            <i class="corner corner--tl" aria-hidden="true"></i><i class="corner corner--tr" aria-hidden="true"></i>
+            <div class="hm-frame hm-frame--main">
+              <div class="hm-parallax" data-parallax="7">
+                <img class="hm-photo__img" src="./assets/img/people-fallback.svg" width="1200" height="1500" alt="Люди, объединённые совместной деятельностью" decoding="async" />
+                <img class="hm-photo__img hm-photo__img--photo" id="hero-photo" alt="" aria-hidden="true" decoding="async"
+                     data-photo="https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=1400&auto=format&fit=crop"
+                     data-photo-alt="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?q=80&w=1400&auto=format&fit=crop" />
+              </div>
+            </div>
+            <div class="hm-frame hm-frame--sub">
+              <div class="hm-parallax" data-parallax="4">
+                <img class="hm-photo__img" src="./assets/img/architecture-fallback.svg" width="1200" height="1500" alt="" aria-hidden="true" decoding="async" />
+                <img class="hm-photo__img hm-photo__img--photo" alt="" aria-hidden="true" decoding="async"
+                     data-photo="https://images.unsplash.com/photo-1487958449943-2429e8be8625?q=80&w=900&auto=format&fit=crop"
+                     data-photo-alt="https://images.unsplash.com/photo-1449157291145-7efd050a4d0e?q=80&w=900&auto=format&fit=crop" />
+              </div>
+            </div>
+            <div class="hm-chip mono"><span class="dot dot--ok" aria-hidden="true"></span>ЛЮДИ · ОРГАНИЗАЦИИ · ОБЩЕСТВО</div>
+            <figcaption class="hm-cap mono"><span>FIG. 01</span><span>СОВМЕСТНАЯ ДЕЯТЕЛЬНОСТЬ</span></figcaption>
+          </figure>
+        </div>
+
+        <a class="scroll-cue" href="#about" data-hero aria-label="Прокрутить к разделу о проекте">
+          <span class="scroll-cue__track" aria-hidden="true"><span class="scroll-cue__dot"></span></span>
+          <span class="scroll-cue__label mono">Листайте вниз — о проекте</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ═══════════ О ПРОЕКТЕ ═══════════ -->
+    <section class="hm-about" id="about" aria-labelledby="about-title">
+      <div class="hm-about__ghost" aria-hidden="true">01</div>
+      <div class="container">
+        <header class="hm-head" data-reveal>
+          <p class="overline mono"><span class="overline__tick" aria-hidden="true"></span>О проекте</p>
+          <h2 class="hm-title" id="about-title">Зачем обществу <em>управление</em></h2>
+          <p class="hm-lead">Совместная деятельность людей не складывается в результат сама собой. Её нужно согласовать: определить цель, распределить работу, поддержать интерес и проверить, что получилось. Это и есть менеджмент.</p>
+        </header>
+
+        <div class="hm-about__grid">
+          <div class="hm-about__copy">
+            <div class="hm-def" data-reveal>
+              <p class="mono hm-def__label">Определение</p>
+              <p class="hm-def__text"><strong>Менеджмент</strong> — профессиональная деятельность по управлению людьми и организациями: постановка целей, планирование, распределение обязанностей, мотивация участников и контроль результатов при ограниченных ресурсах.</p>
+            </div>
+            <div class="hm-prose" data-reveal>
+              <p>Пока люди действуют поодиночке, каждый отвечает только за себя. Как только задача становится общей — построить дом, провести фестиваль, выпустить газету, вылечить пациента, — возникает взаимозависимость: результат каждого нужен другому, сроки связаны, ресурсы общие.</p>
+              <p>Управление появляется как ответ на эту взаимозависимость. Оно снижает неопределённость, распределяет ограниченные ресурсы, делает поведение участников предсказуемым и связывает частные усилия с общим результатом. Поэтому менеджмент изучается в обществознании рядом с темами социальных организаций, деятельности и экономики, а не как отдельная бизнес-дисциплина.</p>
+            </div>
+            <dl class="hm-facts" data-reveal>
+              <div><dt class="mono">Функции управления</dt><dd>4</dd></div>
+              <div><dt class="mono">Принципы Файоля</dt><dd>14</dd></div>
+              <div><dt class="mono">Разделов программы</dt><dd>6</dd></div>
+              <div><dt class="mono">Научное управление</dt><dd>1911</dd></div>
+            </dl>
+          </div>
+
+          <figure class="hm-about__media" data-reveal>
+            <i class="corner corner--tl" aria-hidden="true"></i><i class="corner corner--br" aria-hidden="true"></i>
+            <div class="hm-frame hm-frame--tall">
+              <div class="hm-parallax" data-parallax="6">
+                <img class="hm-photo__img" src="./assets/img/architecture-fallback.svg" width="1200" height="1500" alt="Архитектура как метафора организации: структура, ритм, свет" decoding="async" />
+                <img class="hm-photo__img hm-photo__img--photo" alt="" aria-hidden="true" decoding="async"
+                     data-photo="https://images.unsplash.com/photo-1449157291145-7efd050a4d0e?q=80&w=1200&auto=format&fit=crop"
+                     data-photo-alt="https://images.unsplash.com/photo-1487958449943-2429e8be8625?q=80&w=1200&auto=format&fit=crop" />
+              </div>
+            </div>
+            <figcaption class="hm-cap mono"><span>FIG. 02</span><span>СТРУКТУРА · РИТМ · СВЕТ</span></figcaption>
+            <p class="hm-about__quote">Организация похожа на здание: её держит не количество людей, а связи между ними.</p>
+          </figure>
+        </div>
+
+        <ol class="hm-thesis">
+          <li class="hm-thesis__row" data-reveal>
+            <span class="hm-thesis__idx mono">01</span>
+            <h3 class="hm-thesis__title">Управление работает <em>через людей</em></h3>
+            <p class="hm-thesis__text">Руководитель достигает результата не только собственными действиями, но и организацией действий других. Поэтому он отвечает за итог совместной работы, а не только за свою операцию — в этом главное отличие управленческого труда от исполнительского.</p>
+          </li>
+          <li class="hm-thesis__row" data-reveal>
+            <span class="hm-thesis__idx mono">02</span>
+            <h3 class="hm-thesis__title">Организация — <em>социальная система</em></h3>
+            <p class="hm-thesis__text">Цель, структура, роли, нормы и культура удерживают людей вместе. У целого появляются свойства, которых нет у частей: оркестр звучит не как сумма инструментов. Это называют эмерджентностью, и создаёт её координация, а не численность.</p>
+          </li>
+          <li class="hm-thesis__row" data-reveal>
+            <span class="hm-thesis__idx mono">03</span>
+            <h3 class="hm-thesis__title">Ресурсы ограничены — <em>выбор неизбежен</em></h3>
+            <p class="hm-thesis__text">Время, деньги, люди и внимание всегда конечны. Каждое управленческое решение имеет альтернативную стоимость: выбирая одно, организация отказывается от другого. Эффективность — это не «сделать больше», а получить нужный результат разумной ценой.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ═══════════ КАРТА РАЗДЕЛОВ ═══════════ -->
+    <section class="hm-map" id="map" aria-labelledby="map-title">
+      <div class="container">
+        <header class="hm-head hm-head--row" data-reveal>
+          <div>
+            <p class="overline mono"><span class="overline__tick" aria-hidden="true"></span>Образовательная карта</p>
+            <h2 class="hm-title" id="map-title">Шесть разделов <em>курса</em></h2>
+          </div>
+          <p class="hm-map__hint mono">Выберите раздел — справа появится его содержание</p>
+        </header>
+
+        <div class="hm-map__grid">
+                    <ol class="hm-map__list" id="map-list">
+            <li>
+              <a class="hm-row hm-row--lead is-active" href="./01-foundations.html" data-i="0" aria-current="true">
+                <span class="hm-row__idx mono">01</span>
+                <span class="hm-row__body"><span class="hm-row__title">Понятие менеджмента</span><span class="hm-row__desc">Сущность управления, история, функции, принципы и уровни</span></span>
+                <span class="hm-row__state mono"><span class="dot dot--ok" aria-hidden="true"></span>Доступен</span>
+                <span class="hm-row__arrow" aria-hidden="true">→</span>
+              </a>
+            </li>
+            <li>
+              <a class="hm-row hm-row--next" href="./02-society.html" data-i="1">
+                <span class="hm-row__idx mono">02</span>
+                <span class="hm-row__body"><span class="hm-row__title">Менеджмент в обществе</span><span class="hm-row__desc">Организации как социальные системы и общественные процессы</span></span>
+                <span class="hm-row__state mono"><span class="dot dot--ok" aria-hidden="true"></span>Доступен</span>
+                <span class="hm-row__arrow" aria-hidden="true">→</span>
+              </a>
+            </li>
+            <li>
+              <a class="hm-row" href="./03-leadership.html" data-i="2">
+                <span class="hm-row__idx mono">03</span>
+                <span class="hm-row__body"><span class="hm-row__title">Лидерство и управление людьми</span></span>
+                <span class="hm-row__state mono"><span class="dot dot--ok" aria-hidden="true"></span>Доступен</span>
+                <span class="hm-row__arrow" aria-hidden="true">→</span>
+              </a>
+            </li>
+            <li>
+              <a class="hm-row" href="./04-team.html" data-i="3">
+                <span class="hm-row__idx mono">04</span>
+                <span class="hm-row__body"><span class="hm-row__title">Организация и коллектив</span></span>
+                <span class="hm-row__state mono"><span class="dot dot--ok" aria-hidden="true"></span>Доступен</span>
+                <span class="hm-row__arrow" aria-hidden="true">→</span>
+              </a>
+            </li>
+            <li>
+              <a class="hm-row" href="./05-economy.html" data-i="4">
+                <span class="hm-row__idx mono">05</span>
+                <span class="hm-row__body"><span class="hm-row__title">Менеджмент в экономике</span></span>
+                <span class="hm-row__state mono"><span class="dot dot--ok" aria-hidden="true"></span>Доступен</span>
+                <span class="hm-row__arrow" aria-hidden="true">→</span>
+              </a>
+            </li>
+            <li>
+              <a class="hm-row" href="./06-lab.html" data-i="5">
+                <span class="hm-row__idx mono">06</span>
+                <span class="hm-row__body"><span class="hm-row__title">Практическая лаборатория</span></span>
+                <span class="hm-row__state mono"><span class="dot dot--ok" aria-hidden="true"></span>Доступен</span>
+                <span class="hm-row__arrow" aria-hidden="true">→</span>
+              </a>
+            </li>
+          </ol>
+
+          <aside class="hm-map__panel" id="map-panel" aria-live="polite"></aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ СИСТЕМА ЗНАНИЙ ═══════════ -->
+    <section class="hm-know" id="system" aria-labelledby="know-title">
+      <div class="container">
+        <header class="hm-head hm-head--row" data-reveal>
+          <div>
+            <p class="overline overline--light mono"><span class="overline__tick" aria-hidden="true"></span>Система знаний</p>
+            <h2 class="hm-title hm-title--light" id="know-title">Как всё <em>связано</em></h2>
+          </div>
+          <div class="hm-know__modes" id="know-modes" role="group" aria-label="Режим схемы">
+            <button class="cls-chip is-on" type="button" data-mode="structure" aria-pressed="true">Структура</button>
+            <button class="cls-chip" type="button" data-mode="flows" aria-pressed="false">Потоки</button>
+          </div>
+        </header>
+
+        <div class="hm-know__grid">
+          <div class="hm-know__plot" data-reveal>
+            <svg class="hm-know__svg" id="know-svg" viewBox="0 0 760 560" role="group" aria-label="Схема взаимосвязи менеджмента, людей, организаций, общества и экономики">
+              <g class="kn-structure" fill="none" stroke="currentColor" stroke-width="1.4">
+                <path class="kn-draw" d="M222 140 H538"/>
+                <path class="kn-draw" d="M610 212 V358"/>
+                <path class="kn-draw" d="M538 430 H222"/>
+                <path class="kn-draw" d="M150 358 V212"/>
+                <path class="kn-draw" d="M206 186 L318 246"/>
+                <path class="kn-draw" d="M554 186 L442 246"/>
+                <path class="kn-draw" d="M206 384 L318 314"/>
+                <path class="kn-draw" d="M554 384 L442 314"/>
+              </g>
+              <g class="kn-flows" fill="none" stroke="currentColor" stroke-width="1.6" stroke-dasharray="6 8">
+                <path d="M222 128 H538"/><path d="M622 212 V358"/><path d="M538 442 H222"/><path d="M138 358 V212"/>
+                <path d="M318 236 L206 176"/><path d="M442 236 L554 176"/><path d="M318 324 L206 394"/><path d="M442 324 L554 394"/>
+              </g>
+              <g class="kn-flowlabels mono" font-family="'IBM Plex Mono', monospace" font-size="11" letter-spacing="1.5" fill="currentColor">
+                <text x="380" y="118" text-anchor="middle">ТРУД · РОЛИ</text>
+                <text x="640" y="290" text-anchor="middle">ПРОДУКТЫ</text>
+                <text x="380" y="464" text-anchor="middle">ДОХОДЫ · СПРОС</text>
+                <text x="118" y="290" text-anchor="middle">НОРМЫ</text>
+              </g>
+              <g class="kn-nodes">
+                <g class="kn-node" data-key="people" tabindex="0" role="button" aria-pressed="false" aria-label="Люди">
+                  <circle class="kn-node__box" cx="150" cy="140" r="72"/>
+                  <text class="kn-node__label" x="150" y="145" text-anchor="middle">ЛЮДИ</text>
+                </g>
+                <g class="kn-node" data-key="org" tabindex="0" role="button" aria-pressed="false" aria-label="Организации">
+                  <circle class="kn-node__box" cx="610" cy="140" r="72"/>
+                  <text class="kn-node__label" x="610" y="136" text-anchor="middle">ОРГАНИ-</text>
+                  <text class="kn-node__label" x="610" y="154" text-anchor="middle">ЗАЦИИ</text>
+                </g>
+                <g class="kn-node" data-key="society" tabindex="0" role="button" aria-pressed="false" aria-label="Общество">
+                  <circle class="kn-node__box" cx="150" cy="430" r="72"/>
+                  <text class="kn-node__label" x="150" y="435" text-anchor="middle">ОБЩЕСТВО</text>
+                </g>
+                <g class="kn-node" data-key="economy" tabindex="0" role="button" aria-pressed="false" aria-label="Экономика">
+                  <circle class="kn-node__box" cx="610" cy="430" r="72"/>
+                  <text class="kn-node__label" x="610" y="435" text-anchor="middle">ЭКОНОМИКА</text>
+                </g>
+                <g class="kn-node kn-node--core is-active" data-key="management" tabindex="0" role="button" aria-pressed="true" aria-label="Менеджмент">
+                  <circle class="kn-node__box" cx="380" cy="280" r="88"/>
+                  <text class="kn-node__label" x="380" y="276" text-anchor="middle">МЕНЕДЖ-</text>
+                  <text class="kn-node__label" x="380" y="296" text-anchor="middle">МЕНТ</text>
+                </g>
+              </g>
+            </svg>
+            <p class="hm-know__hint mono">Нажмите на узел схемы · режим «Потоки» показывает, чем обмениваются сферы</p>
+          </div>
+          <div class="hm-know__panel" id="know-panel" aria-live="polite" data-reveal></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ ФИНАЛ ═══════════ -->
+    <section class="hm-final" id="start" aria-labelledby="final-title">
+      <div class="container hm-final__in">
+        <p class="overline overline--light mono" data-reveal><span class="overline__tick" aria-hidden="true"></span>Начните изучение</p>
+        <h2 class="hm-final__title" id="final-title" data-reveal>Изучать менеджмент — значит учиться <em>понимать людей</em></h2>
+        <p class="hm-final__text" data-reveal>Первый раздел уже открыт: определение и сущность управления, история от древних обществ до научного менеджмента, четыре функции, принципы, уровни и роль управления в общественной жизни. Теория сопровождается схемами, таблицами и разбором ситуаций.</p>
+        <div class="hm-final__act" data-reveal>
+          <a class="btn btn--light" href="./01-foundations.html">Открыть раздел 01
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn--outline" href="#map">Посмотреть программу</a>
+        </div>
+        <p class="hm-final__note mono" data-reveal>Раздел 02 «Менеджмент в обществе» готовится к публикации</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__in">
+      <div class="site-footer__brand">
+        <span class="brand__word brand__word--light">MANAGEMENT<span class="brand__dot">.</span></span>
+        <span class="mono site-footer__slogan">THE ART OF MAKING THINGS WORK.</span>
+      </div>
+            <nav class="site-footer__nav mono" aria-label="Навигация в подвале">
+        <a href="./01-foundations.html">01</a>
+        <a href="./02-society.html">02</a>
+        <a href="./03-leadership.html">03</a>
+        <a href="./04-team.html">04</a>
+        <a href="./05-economy.html">05</a>
+        <a href="./06-lab.html">06</a>
+        <a href="#map">Программа</a>
+        <a href="#about">О проекте</a>
+      </nav>
+      <a class="mono site-footer__top" href="#top">Наверх <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" aria-hidden="true"><path d="M12 20V5M6 11l6-6 6 6"/></svg></a>
+    </div>
+    <div class="container site-footer__base mono">
+      <span>© MMXXVI — Management. Образовательный проект по обществознанию</span>
+      <span>55.7558 N / 37.6173 E</span>
+    </div>
+  </footer>
+
+  <div class="toast mono" id="toast" role="status" aria-live="polite"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
